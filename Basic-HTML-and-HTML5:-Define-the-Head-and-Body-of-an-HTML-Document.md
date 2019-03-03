@@ -13,7 +13,9 @@ Example:
 `<html>`
 
   `<head>`
-    
+
+   `<title></title>`
+   
     `<!-- metadata elements -->`
 
   `</head>`
