@@ -1,6 +1,6 @@
 Welcome to HTML lesson
 
-First lesson we going to write header in a code editor
+First lesson we are going to write header in a code editor
 
 `<h1>Hello world</h1>` 
 
