@@ -1,0 +1,1 @@
+We can add as much as `class ` to share style in CSS, as long as it has same class 
