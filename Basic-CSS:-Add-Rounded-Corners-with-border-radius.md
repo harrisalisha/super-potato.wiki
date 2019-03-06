@@ -11,3 +11,5 @@ For example :
     }
 </code>
 This will give rounded corners in our border. 
+
+To make circular corners, we can specify border-radius of 50%.
