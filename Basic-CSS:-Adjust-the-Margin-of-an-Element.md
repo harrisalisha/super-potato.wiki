@@ -15,3 +15,7 @@ Example:
            }
     </style>
 </code>
+
+****Note**** Setting margin to Negative value, will make element grow larger.
+
+example margin : -10px;
