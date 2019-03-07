@@ -17,9 +17,10 @@ Instead of class, remember that we also have id element, lets we try use id.
     #yellow-h1{
       color: yellow; 
     }
-</style> 
+    </style> 
 
-<h1 class="hello world" id="yellow-h1">Hello World!</h1>
+    <h1 class="hello world" id="yellow-h1">Hello World!</h1>
+
 </code>
 
 We add our h1 id called yellow-h1, this will result overide body and classes and styled h1 into yellow.
