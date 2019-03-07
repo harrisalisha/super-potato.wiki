@@ -2,4 +2,24 @@ From the lesson above, it tells that browsers read CSS from top to bottom. That 
 
 Instead of class, remember that we also have id element, lets we try use id. 
 
-Let's override your pink-text and blue-text classes, and make your h1 element orange, by giving the h1 element an id and then styling that id.
+<code>
+
+    <style>
+    body {
+      color: pink;
+    }
+    .hello{
+      color: red; 
+    }
+    .world{
+      color: green; 
+    }
+    #yellow-h1{
+      color: yellow; 
+    }
+</style> 
+
+<h1 class="hello world" id="yellow-h1">Hello World!</h1>
+</code>
+
+We add our h1 id called yellow-h1, this will result overide body and classes and styled h1 into yellow.
